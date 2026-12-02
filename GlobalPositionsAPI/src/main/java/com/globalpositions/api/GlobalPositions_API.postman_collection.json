@@ -1,0 +1,91 @@
+{
+  "info": {
+    "name": "GLOBAL POSITIONS - API Vacantes",
+    "description": "Pruebas de endpoints REST (GET, POST, PUT, DELETE) - Evidencia GA7-220501096-AA5-EV02",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Listar todas las vacantes (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/GlobalPositionsAPI/api/v1/vacantes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["GlobalPositionsAPI", "api", "v1", "vacantes"]
+        }
+      }
+    },
+    {
+      "name": "2. Registrar nueva vacante (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Full Stack Java Developer\",\n  \"empresa\": \"NordicCloud\",\n  \"pais\": \"Alemania\",\n  \"modalidad\": \"Remota\",\n  \"salarioOrigen\": 4900,\n  \"moneda\": \"EUR\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/GlobalPositionsAPI/api/v1/vacantes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["GlobalPositionsAPI", "api", "v1", "vacantes"]
+        }
+      }
+    },
+    {
+      "name": "3. Consultar vacante por ID (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/GlobalPositionsAPI/api/v1/vacantes/3",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["GlobalPositionsAPI", "api", "v1", "vacantes", "3"]
+        }
+      }
+    },
+    {
+      "name": "4. Actualizar vacante (PUT)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Senior Full Stack Java Developer\",\n  \"empresa\": \"NordicCloud\",\n  \"pais\": \"Alemania\",\n  \"modalidad\": \"Hibrida\",\n  \"salarioOrigen\": 5400,\n  \"moneda\": \"EUR\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/GlobalPositionsAPI/api/v1/vacantes/3",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["GlobalPositionsAPI", "api", "v1", "vacantes", "3"]
+        }
+      }
+    },
+    {
+      "name": "5. Eliminar vacante (DELETE)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/GlobalPositionsAPI/api/v1/vacantes/3",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["GlobalPositionsAPI", "api", "v1", "vacantes", "3"]
+        }
+      }
+    }
+  ]
+}
